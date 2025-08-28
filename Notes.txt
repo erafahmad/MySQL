@@ -1,0 +1,33 @@
+    What is MySQL workbench?
+MySQL Workbench is a visual tool for database architects, developers, and DBAs. It
+provides data modeling, SQL development, and comprehensive administration
+tools for server configuration, user administration, backup, and much more.
+
+    What is a Database Management System (DBMS)?
+A Database Management System (DBMS) is software that interacts with end users,
+applications, and the database itself to capture and analyze data. It allows for the
+creation, retrieval, updating, and management of data in databases. If you know
+one DBMS, you can easily transition to another, as they share similar concepts and
+functionalities.
+
+------------------------------------------------------
+
+What is a Database?
+A database is a container that stores related data in an organized way. In MySQL, a
+database holds one or more tables.
+
+* A database is like a folder.
+* Each table is a file inside that folder.
+* The rows in the table are like the content inside each file.
+
+In Excel Language, we can say that
+* A database is like an Excel workbook.
+* Each table is a separate sheet inside that workbook.
+* Each row in the table is like a row in Excel.
+
+CRUD Operations in a Database:
+1. Create
+2. Read 
+3. Update
+4. Delete
+
